@@ -16,6 +16,11 @@ class Prefs(context: Context) {
         get() = sp.getInt("dnd_mode", NotificationManager.INTERRUPTION_FILTER_PRIORITY)
         set(v) = sp.edit().putInt("dnd_mode", v).apply()
 
+    /** Vibrate when the phone goes face down and when it is picked up. */
+    var haptics: Boolean
+        get() = sp.getBoolean("haptics", true)
+        set(v) = sp.edit().putBoolean("haptics", v).apply()
+
     var weChangedDnd: Boolean
         get() = sp.getBoolean("we_changed", false)
         set(v) = sp.edit().putBoolean("we_changed", v).commit().let { }

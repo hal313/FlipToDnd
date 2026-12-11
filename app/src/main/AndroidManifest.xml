@@ -7,6 +7,8 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Optional confirmation taps -->
+    <uses-permission android:name="android.permission.VIBRATE" />
     <!-- Only used on phones without a wake-up accelerometer -->
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <!-- Restart the watcher after a reboot -->

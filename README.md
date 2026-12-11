@@ -20,6 +20,9 @@ The watcher restarts on its own after a reboot.
   in your hand does nothing.
 - Picked up means tilted more than about 45° away from face down. DND is restored within
   about a quarter of a second, or instantly when the screen turns on.
+- **Vibrate on flip** (on by default, switch it off in the app): two short taps when the
+  phone goes face down, one tap when it is picked up. They're sent as alarm vibrations so
+  silent mode doesn't block them, but DND set to total silence can.
 - If DND was **already on** when you flipped the phone, the app leaves it alone and won't
   turn it off on pickup.
 - If you change DND yourself while the phone is face down, your change is kept on pickup.

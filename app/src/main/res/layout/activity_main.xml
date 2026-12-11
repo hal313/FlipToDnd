@@ -86,6 +86,21 @@
                 android:text="@string/mode_silence" />
         </RadioGroup>
 
+        <Switch
+            android:id="@+id/haptics_switch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:minHeight="48dp"
+            android:text="@string/haptics"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/haptics_detail"
+            android:textAppearance="?android:attr/textAppearanceSmall" />
+
         <TextView
             android:id="@+id/sensor_info"
             android:layout_width="match_parent"

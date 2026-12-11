@@ -49,15 +49,21 @@ class FlipService : Service(), SensorEventListener {
 
     private lateinit var sensorManager: SensorManager
     private lateinit var dnd: DndController
+    private lateinit var prefs: Prefs
+    private lateinit var haptics: Haptics
     private var wakeLock: PowerManager.WakeLock? = null
 
     private val detector = FaceDownDetector(
         onFaceDown = {
+            // Vibrate before DND goes on so the new DND can't mute it.
+            if (prefs.haptics) haptics.faceDown()
             dnd.engage()
             updateNotification()
         },
         onPickedUp = {
             dnd.release()
+            // Vibrate after DND is lifted, for the same reason.
+            if (prefs.haptics) haptics.pickedUp()
             updateNotification()
         },
     )
@@ -76,6 +82,8 @@ class FlipService : Service(), SensorEventListener {
         super.onCreate()
         sensorManager = getSystemService(SensorManager::class.java)
         dnd = DndController(this)
+        prefs = Prefs(this)
+        haptics = Haptics(this)
         createChannel()
 
         val notification = buildNotification()

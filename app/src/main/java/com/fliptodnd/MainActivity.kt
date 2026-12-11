@@ -67,6 +67,10 @@ class MainActivity : Activity() {
             }
         }
 
+        val hapticsSwitch = findViewById<Switch>(R.id.haptics_switch)
+        hapticsSwitch.isChecked = prefs.haptics
+        hapticsSwitch.setOnCheckedChangeListener { _, checked -> prefs.haptics = checked }
+
         sensorInfo.setText(
             if (FlipService.usesWakeUpSensor(this)) R.string.sensor_wakeup else R.string.sensor_fallback
         )

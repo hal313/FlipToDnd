@@ -10,6 +10,8 @@
     <string name="mode_priority">Priority only (follows your DND exceptions)</string>
     <string name="mode_alarms">Alarms only</string>
     <string name="mode_silence">Nothing (total silence)</string>
+    <string name="haptics">Vibrate on flip</string>
+    <string name="haptics_detail">Two short taps when the phone is placed face down, one tap when it is picked up.</string>
     <string name="sensor_wakeup">This phone has a wake-up motion sensor, so flipping works even while the screen is off, at low battery cost.</string>
     <string name="sensor_fallback">This phone has no wake-up motion sensor, so the app keeps the processor partly awake while switched on. Expect some extra battery use.</string>
     <string name="channel_name">Face-down watcher</string>
