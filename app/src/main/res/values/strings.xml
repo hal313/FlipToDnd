@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Flip to DND</string>
+    <string name="intro">Place your phone face down on a surface and Do Not Disturb turns on. Pick it up and your previous setting comes back.</string>
+    <string name="step_access">Do Not Disturb access</string>
+    <string name="access_granted">Granted.</string>
+    <string name="access_missing">Not granted yet. Tap the button, find Flip to DND in the list and allow it.</string>
+    <string name="grant_access">Grant access</string>
+    <string name="enable">Turn on DND when face down</string>
+    <string name="mode_title">When face down, allow</string>
+    <string name="mode_priority">Priority only (follows your DND exceptions)</string>
+    <string name="mode_alarms">Alarms only</string>
+    <string name="mode_silence">Nothing (total silence)</string>
+    <string name="sensor_wakeup">This phone has a wake-up motion sensor, so flipping works even while the screen is off, at low battery cost.</string>
+    <string name="sensor_fallback">This phone has no wake-up motion sensor, so the app keeps the processor partly awake while switched on. Expect some extra battery use.</string>
+    <string name="channel_name">Face-down watcher</string>
+    <string name="channel_description">Shown while the app watches for the phone being placed face down.</string>
+    <string name="notification_watching">Watching for face down</string>
+    <string name="notification_active">Face down: Do Not Disturb is on</string>
+    <string name="stop">Stop</string>
+</resources>
